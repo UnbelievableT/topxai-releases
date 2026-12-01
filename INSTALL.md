@@ -1,20 +1,22 @@
-# Installing TopxAI Desktop 1.67.2 on macOS
+# Installing TopxAI Desktop 1.67.3 on macOS
 
-Release: `v1.67.2-macos.20261127`. Download the DMG from `https://dl.topxai.xyz/desktop/updates/darwin/arm64/TopxAI-1.67.2-macOS-arm64.dmg` or from https://topxai.xyz. The release on [TopxAI Releases](https://github.com/UnbelievableT/topxai-releases/releases) carries the notes and these guides only, not the installer.
+Release: `v1.67.3-macos.20261201`. Download the DMG from `https://dl.topxai.xyz/desktop/updates/darwin/arm64/TopxAI-1.67.3-macOS-arm64.dmg` or from https://topxai.xyz. The release on [TopxAI Releases](https://github.com/UnbelievableT/topxai-releases/releases) carries the notes and these guides only, not the installer.
 
-1.57.0 to 1.67.0 update themselves to 1.67.2 ("Upgrading from 1.57.0 to 1.67.0" below); everyone else installs it from the DMG as described here. Coming from 1.56.0 or earlier, whose app had another macOS identifier, you also sign in once more and grant the system permissions again. "Upgrading from 1.56.0" below lists each step.
+1.57.0 to 1.67.2 update themselves to 1.67.3 ("Upgrading from 1.57.0 to 1.67.2" below); everyone else installs it from the DMG as described here. Coming from 1.56.0 or earlier, whose app had another macOS identifier, you also sign in once more and grant the system permissions again. "Upgrading from 1.56.0" below lists each step.
 
 ## Requirements
 
 - Apple Silicon (arm64) with macOS 15.0 or later. This package does not run on Intel Macs or Windows.
-- The DMG is about 790 MB and the installed app about 1.17 GB. The tool runtime (Python, Node.js, LibreOffice, Blender, Chromium and others) is not inside the app: TopxAI downloads it from `dl.topxai.xyz`, about 1.32 GB, and unpacks it to about 3.19 GB in `~/.local/share/topxai-desktop/runtimes/`. Keep about 5 GB free for that; the download is deleted once it is unpacked. Chats work meanwhile. Documents, browser tasks, computer control and 3D work start once the tools are installed, and Skills shows how far the download is. A download cut off by quitting or by losing the network continues where it stopped.
-- 1.67.2 uses the same runtime as 1.63.0 to 1.67.0 (2026.11.20.1). A Mac that already runs one of them keeps the runtime it downloaded and downloads nothing more after the update.
-- Its package, signature and notarization were checked on 2026-11-27. The macOS 15 minimum comes from the build settings and has not been checked on a macOS 15 machine.
-- The app is signed with an Apple Developer ID (YULUN XUE, ADZG57QP62) and notarized by Apple.
+- The DMG is about 766 MB and the installed app about 1.4 GB. The tool runtime (Python, Node.js, LibreOffice, Blender, Chromium and others) is not inside the app: TopxAI downloads it from `dl.topxai.xyz`, about 1,270 MB, and unpacks it to about 3.2 GB in `~/.local/share/topxai-desktop/runtimes/`; the download is deleted once it is unpacked. Keep room for both on the startup disk. A download cut off by quitting or by losing the network continues where it stopped.
+- 1.67.3 uses a new runtime, 2026.11.28.1: Python 3.15.2, Node 24.22.3, LibreOffice 26.8.3 and Blender 5.3.0. Every Mac downloads it once after installing or updating, also a Mac that already has 2026.11.20.1 from 1.63.0 to 1.67.2.
+  - On a Mac that has an earlier runtime, chats and their tools keep using it while the new one downloads. The new one is used from the first start of TopxAI after its download is complete, and the earlier one is deleted then. Until that start, the earlier runtime and the new one are both on the disk.
+  - On a Mac with no runtime yet, chats work meanwhile, but documents, browser tasks, computer control and 3D work start once the tools are installed, and Skills shows how far the download is.
+- Its package, signature and notarization were checked on 2026-12-01. The macOS 15 minimum comes from the build settings and has not been checked on a macOS 15 machine.
+- The app is signed with an Apple Developer ID (team ADZG57QP62) and notarized by Apple.
 
 ## Install and first launch
 
-1. Download `TopxAI-1.67.2-macOS-arm64.dmg`.
+1. Download `TopxAI-1.67.3-macOS-arm64.dmg`.
 2. Quit any older TopxAI completely, open the DMG, drag `TopxAI Desktop.app` into Applications, and start it from Applications. Don't run two versions at once.
 3. On first launch macOS asks whether to open an app downloaded from the Internet. Check that it names TopxAI Desktop and click **Open**.
 
@@ -22,27 +24,29 @@ If macOS says it cannot verify the developer, cannot check the app for malware, 
 
 The first launch asks for a display language: English by default, or 简体中文, 日本語, Русский, Español. You can change it later in Settings. A language chosen in an earlier version is kept.
 
-## Upgrading from 1.57.0 to 1.67.0
+While TopxAI starts, the opening screen says which stage it is at. If the start takes longer than 20 seconds it offers **Keep waiting**, **Restart TopxAI**, **Open logs** and **Report a problem**; if it fails, it says where and why and offers **Try again**.
 
-These versions are offered 1.67.2 when they check for updates, at start and every four hours. They download it in the background (460 MB) and install it when you quit TopxAI, or at once with **Install & restart** in Settings. On 1.64.0 to 1.67.0 the row above your account in the sidebar shows the download and the preparation, then that 1.67.2 is ready, with **Restart now**. You can also quit TopxAI and replace the app in Applications with the one in the DMG, as above. Either way your sign-in and the permissions you granted stay, because these versions carry the same identifier and signature.
+## Upgrading from 1.57.0 to 1.67.2
 
-A 1.67.0 updated itself to 1.67.2 in a test, through a local copy of the update address: it downloaded the whole update, macOS installed it, and after the restart 1.67.2 ran and passed the signature and notarization checks. 1.57.0 to 1.66.2 were not tried with 1.67.2.
+These versions are offered 1.67.3 when they check for updates, at start and every four hours. They download it in the background with their own updater (the update ZIP is 442 MB) and install it when you quit TopxAI, or at once with **Install & restart** in Settings. On 1.64.0 to 1.67.2 the row above your account in the sidebar shows the download and the preparation, then that 1.67.3 is ready, with **Restart now**. You can also quit TopxAI and replace the app in Applications with the one in the DMG, as above. Either way your sign-in and the permissions you granted stay, because these versions carry the same identifier and signature.
 
-1.67.2 stores memory and learning on this computer in a new format, which older versions cannot read. Going back to 1.67.0 or earlier after the update loses memory and learning on that computer, and a learning backup saved on 1.67.2 does not open on 1.67.0.
+After the restart, 1.67.3 downloads the new tool runtime once, as described under "Requirements". Which of these updates were tried is in the release notes, under "Not yet tried".
+
+1.67.3 removes checkpoints and the pull request panel. Its first start deletes the checkpoints a chat saved, the copies of files they kept, and the panel's records. A checkpoint restore that had stopped partway first puts its files back and says so in its chat. Folders you exported from a checkpoint stay where they are. Going back from 1.67.3 to an earlier version has not been tried and brings none of this back. As with 1.67.2, going back to 1.67.0 or earlier also loses memory and learning on that computer.
 
 If macOS asks for an administrator's password while TopxAI installs an update, your account cannot change the app where it is. Enter the password, or quit TopxAI and replace the app with the one in the DMG.
 
-On 1.63.0, the update is not ready the moment its download ends: macOS takes a few more minutes to unpack and check it. During that time **Install & restart** shows nothing, and quitting leaves 1.67.2 to install only when you click **Install & restart** again. 1.64.0 and later fix this, but the update from 1.63.0 still runs 1.63.0's updater. If 1.67.2 does not install, quit TopxAI and replace the app with the one in the DMG.
+On 1.63.0, the update is not ready the moment its download ends: macOS takes a few more minutes to unpack and check it. During that time **Install & restart** shows nothing, and quitting leaves 1.67.3 to install only when you click **Install & restart** again. 1.64.0 and later fix this, but the update from 1.63.0 still runs 1.63.0's updater. If 1.67.3 does not install, quit TopxAI and replace the app with the one in the DMG.
 
-Coming from 1.57.0, 1.58.0 or 1.59.0, 1.67.2 downloads its tool runtime after the update, as described under "Requirements": the old runtime was inside the old app. The update-related notes of the 1.63.0 guide apply to them too: phones pair from the web edition, your own computers reach each other without approval, and Grok's command-line tool is no longer an Agent.
+Coming from 1.57.0, 1.58.0 or 1.59.0, there is no earlier runtime to keep using: the old one was inside the old app, so the tools wait for the download. The update-related notes of the 1.63.0 guide apply to them too: phones pair from the web edition, your own computers reach each other without approval, and Grok's command-line tool is no longer an Agent.
 
 ## Upgrading from 1.56.0
 
 1.56.0 does not install updates by itself. It tells you that a new version is available and opens the download in your browser. Quit TopxAI, then replace the app in Applications with the new one.
 
-After the first launch of 1.67.2:
+After the first launch of 1.67.3:
 
-- **Sign in again.** The account 1.56.0 stored belongs to the old address, so 1.67.2 starts signed out. Your balance, keys and purchases are on the account and are there once you sign in.
+- **Sign in again.** The account 1.56.0 stored belongs to the old address, so 1.67.3 starts signed out. Your balance, keys and purchases are on the account and are there once you sign in.
 - **Grant Accessibility and Screen Recording again** if you use computer control, as described under "System permissions". The entry left by 1.56.0 no longer applies to the new app.
 - **Allow notifications again** when macOS asks.
 - **Turn "Start in the background at login" on again** in Settings if you had it on, and allow TopxAI under Login Items in System Settings.
@@ -58,9 +62,11 @@ An upgrade straight from 1.52.x has not been tried; chats from 1.52.x may not ap
 
 ## Updates
 
-1.67.2 checks `https://dl.topxai.xyz/desktop/updates/darwin/arm64/` for a newer version when it starts and every four hours. It downloads a newer version in the background; with **Download updates automatically** off, it downloads only when you choose. A row above your account in the sidebar shows the download and the preparation, then "is ready · Restart now"; one notice tells you once, and the tray menu and Settings › Updates can restart too. A click while the update is being prepared restarts TopxAI as soon as the update is ready. A version goes into the update address only after an update from the version before it has installed itself in a test.
+1.67.3 checks `https://dl.topxai.xyz/desktop/updates/darwin/arm64/` for a newer version when it starts and every four hours, and downloads a newer version itself, in the background. It copies the parts of the update this Mac already has and fetches only the rest, checking each part as it arrives. A lost connection, a server error or quitting TopxAI does not start the download over: the row above your account says when it waits for the network or for room on the disk, and goes on by itself. A Mac installed from the DMG first prepares its copy of the app at low priority, which can take a few minutes; the row says "Getting ready to download" meanwhile. With **Download updates automatically** off, it downloads only when you choose.
 
-If TopxAI cannot restart into the new version, the window says so at once, with **Try again** and **Download the full installer**, and TopxAI keeps working as before. The install TopxAI makes by itself while you are away waits for a command left running in one of its terminals.
+The row then shows the amount and the time left, and "is ready · Restart now" at the end; one notice tells you once, and the tray menu and Settings › Updates can restart too. A click while the update is being prepared restarts TopxAI as soon as the update is ready. A version goes into the update address only after an update from the version before it has installed itself in a test.
+
+If a download cannot become the update, the row offers **Download the full installer**, and the next check tries again. If TopxAI cannot restart into the new version, the window says so at once, with **Try again** and **Download the full installer**, and TopxAI keeps working as before. The install TopxAI makes by itself while you are away waits for a command left running in one of its terminals.
 
 A copy of TopxAI signed with another certificate than the release, such as one built on your own Mac, cannot update itself: macOS refuses the update. TopxAI says so once and offers **Download the full installer**, which opens the DMG, instead of downloading the update again at every start.
 
@@ -73,20 +79,34 @@ Opening the app does not grant these. Allow them in **System Settings**, **Priva
 - **Accessibility**, for clicking and typing when TopxAI operates your Mac. If TopxAI isn't listed, add it from Applications with the + button.
 - **Screen Recording** (named Screen & System Audio Recording on newer systems), for reading the screen.
 - **Full Disk Access**, for chats that search or read outside the project folder: Desktop, Documents, Downloads and Library. Without it macOS refuses such commands, and the chat is told that retrying will not help.
-- **Automation**, listed since 1.64.0, for controlling other apps through Apple events. Since 1.67.2 it shows which open apps TopxAI may control.
+- **Automation**, for controlling other apps through Apple events. The page shows which open apps TopxAI may control.
+
+Since 1.67.3 computer control runs through Cua Driver, which ships inside the app instead of the tool runtime. Besides the macOS permissions, a chat asks you the first time it uses an app, and names what it may do there.
 
 After upgrading from 1.56.0 or earlier, grant Accessibility and Screen Recording once more: if a TopxAI entry is already in a list, remove it with the − button and add the app again from Applications. Replacing 1.57.0 or later keeps the grants, because those versions carry the same identifier and signature.
 
 Project folder access is requested when a feature needs it. If macOS asks you to quit and reopen the app, do so, then check the permissions again in TopxAI. Apple explains [Accessibility](https://support.apple.com/guide/mac-help/mh43185/mac) and [Screen Recording](https://support.apple.com/guide/mac-help/mchl592e5686/mac) access.
 
+## The browser extension
+
+Desktop chats can work in your own Chrome or Edge through the TopxAI extension. Version 2.0 connects through the browser's native messaging, with no port and no pairing code, and needs TopxAI Desktop 1.67.3 or later. TopxAI registers it for Chrome, Edge, Brave, Arc, Vivaldi and Chromium each time it starts.
+
+Until its Chrome Web Store page is public, install the extension from a zip:
+
+1. In TopxAI, open Settings › Permissions › Browser connection and choose **Export extension (.zip)**, or choose **Download from topxai.xyz**.
+2. Unzip it, open `chrome://extensions` (`edge://extensions` in Edge), turn on Developer mode, choose **Load unpacked** and select the unzipped folder.
+3. In the extension's side panel, turn on "Let desktop chats use this browser".
+
+A copy installed this way does not update itself: a newer version is downloaded and loaded again. Once the store page is public, Settings shows **Get it from the Chrome Web Store** by itself; remove the unpacked copy before you install the one from the store. If an extension older than 2.0 is still installed, Settings names the browser and profile: remove it there, since it no longer connects.
+
 ## Checking the download
 
-The DMG's SHA-256 is `48c68aedfb65e0241b2218d1df7a7e61f53ff7508a96cad09ba3138892bf4ca5`, also listed in `https://dl.topxai.xyz/desktop/updates/darwin/arm64/SHA256SUMS-1.67.2`. Open Terminal in the folder that holds the DMG and run:
+The DMG's SHA-256 is `ade41075a5f6c7586070ae19017461b5eecf304124c3f06cc94fb4764aadbf4f`, also listed in `https://dl.topxai.xyz/desktop/updates/darwin/arm64/SHA256SUMS-1.67.3`. Open Terminal in the folder that holds the DMG and run:
 
 ```sh
-shasum -a 256 TopxAI-1.67.2-macOS-arm64.dmg
+shasum -a 256 TopxAI-1.67.3-macOS-arm64.dmg
 ```
 
-The value must equal the DMG's line in `SHA256SUMS-1.67.2`. The command only reads the file. Don't compare with a checksum from another version.
+The value must equal the DMG's line in `SHA256SUMS-1.67.3`. The command only reads the file. Don't compare with a checksum from another version.
 
 When reporting an installation problem, write to support@topxai.xyz with your macOS version, chip, app version and the error message. Never include passwords, API keys or private chat content.
