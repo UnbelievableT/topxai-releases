@@ -4,11 +4,19 @@ English · [简体中文](README.zh-CN.md)
 
 Public installers and installation instructions for TopxAI Desktop. This repository distributes the desktop app; it does not contain the product's source code.
 
+## Download for Windows
+
+**[Download TopxAI Desktop 1.68.3 for Windows 10 or 11 (x64)](https://dl.topxai.xyz/desktop/updates/win32/x64/TopxAI-Desktop-1.68.3-windows-x64-setup.exe)** · [Beijing mirror](https://topxai-cn.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.3-windows-x64-setup.exe) · [Tokyo mirror](https://topxai.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.3-windows-x64-setup.exe)
+
+The 1.73 GB installer is digitally signed by Hangzhou Alpha Page Intelligent Technology Co., Ltd. You can update directly from 1.67.9 in Settings → General. Leave the existing installation in place.
+
+[Release notes and installation guides](https://github.com/UnbelievableT/topxai-releases/releases/tag/v1.68.3-windows.20261214) · [SHA-256 checksums](https://dl.topxai.xyz/desktop/updates/win32/x64/SHA256SUMS-1.68.3)
+
 ## Download for macOS
 
 **[Download TopxAI Desktop 1.68.2 (Apple silicon)](https://dl.topxai.xyz/desktop/updates/darwin/arm64/TopxAI-1.68.2-macOS-arm64.dmg)**
 
-[Release notes](https://github.com/UnbelievableT/topxai-releases/releases/latest), or download from https://topxai.xyz
+[Release notes](https://github.com/UnbelievableT/topxai-releases/releases/tag/v1.68.2-macos.20261212), or download from https://topxai.xyz
 
 The installers are kept on `dl.topxai.xyz`; the releases here carry the notes and installation instructions. Earlier versions keep their release pages.
 
@@ -22,7 +30,7 @@ Each version's checksums are in `SHA256SUMS-<version>` beside its installer, for
 
 [English installation instructions](INSTALL.md) · [中文安装说明](INSTALL.zh-CN.md)
 
-## Updates and feedback
+## macOS updates and feedback
 
 From 1.57.0 on, the app updates itself: it checks for a newer version at launch and every four hours, downloads it in the background and installs it when you quit, or at once from Settings. 1.57.0 to 1.68.1 update themselves to 1.68.2: 1.67.4 to 1.68.1 download only the parts that changed (about 140 MB from 1.68.1), earlier versions the whole 467 MB update. A Mac on 1.68.0 or 1.68.1 keeps its tools; one coming from an earlier version downloads the new tools once, about 1.47 GB, while the earlier ones keep working. From 1.56.0 or earlier, quit the old version, then replace the app with the one in the new DMG.
 
