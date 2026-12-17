@@ -6,11 +6,11 @@ TopxAI 的公开安装包与安装说明。此仓库用于分发桌面客户端�
 
 ## 下载 Windows 版
 
-**[下载 TopxAI Desktop 1.68.4，适用于 Windows 10 或 11（x64）](https://dl.topxai.xyz/desktop/updates/win32/x64/TopxAI-Desktop-1.68.4-windows-x64-setup.exe)** · [北京镜像](https://topxai-cn.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.4-windows-x64-setup.exe) · [东京镜像](https://topxai.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.4-windows-x64-setup.exe)
+**[下载 TopxAI Desktop 1.68.5，适用于 Windows 10 或 11（x64）](https://dl.topxai.xyz/desktop/updates/win32/x64/TopxAI-Desktop-1.68.5-windows-x64-setup.exe)** · [北京镜像](https://topxai-cn.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.5-windows-x64-setup.exe) · [东京镜像](https://topxai.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.5-windows-x64-setup.exe)
 
-安装包约 1.73 GB，由 Hangzhou Alpha Page Intelligent Technology Co., Ltd. 签名。1.68.3 可以在「设置 → 通用」里直接升级，无需卸载。
+安装包约 1.73 GB，由 Hangzhou Alpha Page Intelligent Technology Co., Ltd. 签名。1.68.4 可以在「设置 → 通用」里直接升级，无需卸载。
 
-[发布说明和安装指南](https://github.com/UnbelievableT/topxai-releases/releases/tag/v1.68.4-windows.20261216) · [SHA-256 校验值](https://dl.topxai.xyz/desktop/updates/win32/x64/SHA256SUMS-1.68.4)
+[发布说明和安装指南](https://github.com/UnbelievableT/topxai-releases/releases/tag/v1.68.5-windows.20261217) · [SHA-256 校验值](https://dl.topxai.xyz/desktop/updates/win32/x64/SHA256SUMS-1.68.5)
 
 ## 下载 macOS 版
 

@@ -6,11 +6,11 @@ Public installers and installation instructions for TopxAI Desktop. This reposit
 
 ## Download for Windows
 
-**[Download TopxAI Desktop 1.68.4 for Windows 10 or 11 (x64)](https://dl.topxai.xyz/desktop/updates/win32/x64/TopxAI-Desktop-1.68.4-windows-x64-setup.exe)** · [Beijing mirror](https://topxai-cn.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.4-windows-x64-setup.exe) · [Tokyo mirror](https://topxai.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.4-windows-x64-setup.exe)
+**[Download TopxAI Desktop 1.68.5 for Windows 10 or 11 (x64)](https://dl.topxai.xyz/desktop/updates/win32/x64/TopxAI-Desktop-1.68.5-windows-x64-setup.exe)** · [Beijing mirror](https://topxai-cn.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.5-windows-x64-setup.exe) · [Tokyo mirror](https://topxai.oss-accelerate.aliyuncs.com/desktop/updates/win32/x64/TopxAI-Desktop-1.68.5-windows-x64-setup.exe)
 
-The 1.73 GB installer is digitally signed by Hangzhou Alpha Page Intelligent Technology Co., Ltd. You can update directly from 1.68.3 in Settings → General. Leave the existing installation in place.
+The 1.73 GB installer is digitally signed by Hangzhou Alpha Page Intelligent Technology Co., Ltd. You can update directly from 1.68.4 in Settings → General. Leave the existing installation in place.
 
-[Release notes and installation guides](https://github.com/UnbelievableT/topxai-releases/releases/tag/v1.68.4-windows.20261216) · [SHA-256 checksums](https://dl.topxai.xyz/desktop/updates/win32/x64/SHA256SUMS-1.68.4)
+[Release notes and installation guides](https://github.com/UnbelievableT/topxai-releases/releases/tag/v1.68.5-windows.20261217) · [SHA-256 checksums](https://dl.topxai.xyz/desktop/updates/win32/x64/SHA256SUMS-1.68.5)
 
 ## Download for macOS
 
